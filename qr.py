@@ -1,6 +1,8 @@
 import qrcode
 from qrcode.constants import ERROR_CORRECT_H
 
+import utils.transport
+import utils.session
 def generate_qr_code(
     url: str,
     output_file: str = "qr.png",
